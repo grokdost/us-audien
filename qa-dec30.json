@@ -1,0 +1,33 @@
+{
+  "file": "/workspace/render-batch-2/sites/us-audien/index.html",
+  "title": "Audien Hearing Aids™ | USA Website",
+  "wordCount": 2230,
+  "dashes": {
+    "total": 0,
+    "em": 0,
+    "en": 0,
+    "spacedHyphen": 0
+  },
+  "bannedCount": 0,
+  "bannedHits": [],
+  "missingFullStopCount": 24,
+  "missingFullStop": [
+    "<p>: ...Affordable OTC hearing aids",
+    "<p>: ...Rechargeable and discreet",
+    "<p>: ...Atom ONE · regular $149.00 · save 34%",
+    "<p>: ...In-the-ear rechargeable OTC hearing aid",
+    "<p>: ...Adults with mild to moderate hearing loss"
+  ],
+  "prefixDupsCount": 0,
+  "prefixDups": [],
+  "missingImagesCount": 0,
+  "missingImages": [],
+  "maxSiblingOverlap": 6.46,
+  "maxOverlapSibling": "eng-audien",
+  "identicalSents": 16,
+  "identicalSamples": [
+    "audien-atom: advertising disclosure we may earn a commission when you buy through links on th",
+    "audien-hearing: advertising disclosure we may earn a commission when you buy through links on th",
+    "eng-audien: audien atom 2 review updated september 2026"
+  ]
+}
